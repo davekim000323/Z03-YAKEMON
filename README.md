@@ -1,6 +1,15 @@
-# Yakemon - Pokemon Battle AI Project ⚡
+<p align="center"><img src=".github/banner.svg" width="100%" alt="Z03 Yakemon"></p>
 
-## What are we building?
+<p align="center">
+  <img src="https://img.shields.io/badge/status-archived-a16207?style=flat-square&labelColor=24292f" alt="status archived">
+  <img src="https://img.shields.io/badge/PyTorch-a16207?style=flat-square" alt="PyTorch">
+  <img src="https://img.shields.io/badge/DQN-a16207?style=flat-square" alt="DQN">
+  <img src="https://img.shields.io/badge/Gym-a16207?style=flat-square" alt="Gym">
+</p>
+
+> A dueling double DQN agent for Pokémon battles, trained on a custom battle simulator for YAICON 6th, 2025.
+
+## Overview
 
 This is a YAICON project where we're building **an AI that can beat humans at Pokemon battles**.
 Our goal is simple but challenging: achieve 60%+ win rate against members of Yonsei's Pokemon club 'Pocenyeon' battle division. Pokemon battles might look simple, but they're incredibly complex - type matchups, status effects, stat changes, switching timing, probability calculations... there's a lot going on under the hood.
@@ -75,37 +84,6 @@ elif was_effective == -2:  # 1/4 damage
 
 ```
 
-## Running the Code
-
-### Setup
-
-```bash
-git clone https://github.com/Dindb-dong/Yakemon_RL.git
-cd Yakemon_RL
-pip install -r requirements.txt
-```
-
-### Training
-
-```bash
-# Train DDDQN agent and Make a visualization and Test
-python training_dqn.py
-# You can use your own Hyperparams
-```
-
-### Key Files
-
-```
-yakemon/
-├── env/battle_env.py              # Gym environment
-├── RL/
-│   ├── get_state_vector.py        # 1237-dim state creation
-│   ├── reward_calculator.py       # Complex reward function
-│   └── base_ai_choose_action.py   # base ai actions
-├── agent/dddqn_agent.py           # DDDQN implementation
-└── context/                       # Battle state management
-```
-
 ## Challenges We Faced
 
 ### 1. Reward Sparsity
@@ -143,9 +121,43 @@ The AI is learning some cool behaviors:
 - **Ability awareness**: Avoids moves that get nullified
 - **Hazard play**: Uses entry hazards strategically
 
-## Team
+## Setup
+
+### Install
+
+```bash
+git clone https://github.com/Dindb-dong/Yakemon_RL.git
+cd Yakemon_RL
+pip install -r requirements.txt
+```
+
+### Training
+
+```bash
+# Train DDDQN agent and Make a visualization and Test
+python training_dqn.py
+# You can use your own Hyperparams
+```
+
+## Layout
+
+```text
+├── env/battle_env.py              # Gym environment
+├── RL/
+│   ├── get_state_vector.py        # 1237-dim state creation
+│   ├── reward_calculator.py       # Complex reward function
+│   └── base_ai_choose_action.py   # base ai actions
+├── agent/dddqn_agent.py           # DDDQN implementation
+└── context/                       # Battle state management
+```
+
+## Credits
 
 - **김동욱**: Project lead, simulator integration
 - **김재후**: RL algorithms, DDDQN implementation
 - **박민우**: RL algorithms, early learning implementations
 - **김현중**: Reward function design
+
+---
+
+<sub>Z03 · Archive, pre-PhD · Dave (Hyeonjung) Kim · <a href="https://davekim000323.github.io">davekim000323.github.io</a></sub>
