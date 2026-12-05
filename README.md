@@ -1,13 +1,8 @@
 <p align="center"><img src=".github/banner.svg" width="100%" alt="Z03 Yakemon"></p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/status-archived-a16207?style=flat-square&labelColor=24292f" alt="status archived">
-  <img src="https://img.shields.io/badge/PyTorch-a16207?style=flat-square" alt="PyTorch">
-  <img src="https://img.shields.io/badge/DQN-a16207?style=flat-square" alt="DQN">
-  <img src="https://img.shields.io/badge/Gym-a16207?style=flat-square" alt="Gym">
-</p>
+A dueling double DQN agent for Pokémon battles, trained on a custom battle simulator.
 
-> A dueling double DQN agent for Pokémon battles, trained on a custom battle simulator for YAICON 6th, 2025.
+<sub><b>Archived</b> &nbsp;·&nbsp; PyTorch, DQN &nbsp;·&nbsp; Yonsei AI, YAICON 2025</sub>
 
 ## Overview
 
@@ -160,4 +155,4 @@ python training_dqn.py
 
 ---
 
-<sub>Z03 · Archive, pre-PhD · Dave (Hyeonjung) Kim · <a href="https://davekim000323.github.io">davekim000323.github.io</a></sub>
+<sub>Z03 · Archive · Dave (Hyeonjung) Kim · <a href="https://davekim000323.github.io">davekim000323.github.io</a></sub>
