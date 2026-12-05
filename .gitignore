@@ -1,6 +1,14 @@
+# shared by every project repo
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+assets/
+ext/
+runs/
+
+# this project
 # Python cache files
-**/__pycache__/
-**/*.pyc
 **/*.pyo
 **/*.pyd
 **/*.pyw
@@ -15,7 +23,6 @@
 # Environment
 .env
 venv/
-.venv/
 
 # Model
 models/
@@ -30,5 +37,3 @@ build/
 
 # Logs
 *.log
-
-.DS_Store

@@ -137,14 +137,18 @@ python training_dqn.py
 ## Layout
 
 ```text
-├── env/battle_env.py              # Gym environment
-├── RL/
-│   ├── get_state_vector.py        # 1237-dim state creation
-│   ├── reward_calculator.py       # Complex reward function
-│   └── base_ai_choose_action.py   # base ai actions
-├── agent/dddqn_agent.py           # DDDQN implementation
-└── context/                       # Battle state management
+env/                   # Gym battle environment
+RL/                    # state vector, reward, base AI actions
+agent/                 # DDDQN agent
+context/               # battle state management
+utils/                 # simulator helpers
+p_data/, p_models/     # Pokémon data and model classes
+best_models/           # trained checkpoints
+notebooks/             # rainbow and DQN training notebooks
+training_dqn.py        # train, visualize and test the DDDQN agent
 ```
+
+`assets/` holds weights and downloaded data, `ext/` third-party clones and `runs/` outputs. All three are gitignored in every project repo.
 
 ## Credits
 
